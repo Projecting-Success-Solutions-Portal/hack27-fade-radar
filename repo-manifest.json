@@ -1,0 +1,121 @@
+{
+  "event": {
+    "name": "hack27",
+    "slug": "hack27",
+    "repo": "hack27",
+    "topics": [
+      "solution-centre",
+      "hack27",
+      "microsoft-teams",
+      "microsoft-forms",
+      "youtube",
+      "hackathon",
+      "innovation",
+      "solution-design",
+      "pitching",
+      "judging",
+      "challenge1",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "ndas",
+      "workplace-harassment",
+      "policy-reform",
+      "data-evidence",
+      "advocacy",
+      "next-js"
+    ],
+    "technologies": [
+      "Microsoft Teams",
+      "Microsoft Forms",
+      "YouTube",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "LLM",
+      "Tailwind CSS",
+      "Power BI",
+      "Microsoft Excel",
+      "PowerPoint",
+      "Python",
+      "Jupyter",
+      "pandas",
+      "scikit-learn",
+      "XGBoost",
+      "SHAP",
+      "NumPy",
+      "SciPy",
+      "matplotlib",
+      "Streamlit",
+      "Plotly",
+      "Ollama",
+      "AI",
+      "large-language-models",
+      "Microsoft 365",
+      "local-ai-models"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Rolls\u2011Royce \u2013 Forecast Fade: Restoring Confidence in Supply Chain Spend",
+      "challenge_description": "This challenge, presented by Rolls\u2011Royce, focuses on addressing \u2018forecast fade\u2019 in supply chain spend commitments. Programme Directors must commit forecasts to the CFO that directly influence funding and investment decisions, yet these forecasts often deteriorate over time and lack credibility. Teams are asked to design a product or analytical approach that not only improves forecast accuracy, but explains why forecasts fail, identifies the suppliers, contracts or behaviours driving error, and provides prescriptive, executive\u2011grade insights that leaders can confidently act on.",
+      "challenge_slug": "challenge3",
+      "team_name": "Fade Radar",
+      "team_slug": "b",
+      "name": "hack27-fade-radar",
+      "child_repo_path": "submissions/hack27-challenge3-b",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack27-fade-radar.git",
+      "description": "Fade Radar delivered Fade Radar, a lightweight, executive\u2011facing application that visualises forecast fade and risk signals in supply chain spend. The solution focuses on making forecast deterioration visible over time and framing it in a way Programme Directors can quickly understand and use when engaging the CFO.",
+      "key_outcomes": "Enables faster and more confident funding conversations by giving leaders an immediate view of forecast fade and risk drivers, reducing time spent interpreting raw data and improving the credibility of spend commitments.",
+      "important_files": [
+        {
+          "path": "Solution of the Challenge/Fade Radar App.url",
+          "purpose": "Link to the live Fade Radar application demonstrating the executive forecasting view."
+        },
+        {
+          "path": "Supporting Documents/miro.com.url",
+          "purpose": "Miro board capturing the design thinking, user journey and insight framing."
+        },
+        {
+          "path": "Supporting Documents/Our Github Repo.url",
+          "purpose": "Link to the team\u2019s GitHub repository containing the Fade Radar solution code."
+        }
+      ],
+      "required_fields": {
+        "summary": "An executive\u2011ready visual tool that highlights forecast fade and confidence issues in supply chain spend.",
+        "problem": "Programme Directors struggle to explain why forecasts deteriorate and to present credible numbers to the CFO.",
+        "approach": "Build a simple, interactive application that surfaces forecast fade patterns and risk signals over time.",
+        "deliverables": "Live Fade Radar app, supporting design artefacts and source code repository."
+      },
+      "thumbnail_path": "",
+      "topics": [
+        "solution-centre",
+        "hack27",
+        "challenge3",
+        "streamlit",
+        "python",
+        "data-analytics",
+        "visualisation",
+        "forecasting",
+        "decision-support",
+        "supply-chain",
+        "executive-insight"
+      ],
+      "technologies": [
+        "Streamlit",
+        "Python",
+        "data-analytics",
+        "visualisation"
+      ],
+      "members": []
+    }
+  ]
+}
